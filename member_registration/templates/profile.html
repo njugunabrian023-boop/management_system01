@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Members System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="../../static/assets/styles/bootstrap/css/bootstrap.css" rel="stylesheet">
+</head>
+
+<!-- NAVBAR START -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">MemberSystem</a>
+
+    <!-- Toggle button for mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Member Details</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Members List</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Profile</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- NAVBAR END -->
+
+<!-- Bootstrap JS -->
+<script src="../../static/assets/styles/bootstrap/js/bootstrap.bundle.js"></script>
+
+
+</head>
+
+<body>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background: linear-gradient(135deg,#0f172a,#1e293b);
+    }
+
+    .form-container{
+        background:white;
+        padding:35px 30px;
+        border-radius:14px;
+        width:350px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.3);
+        animation:fade 0.6s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0; transform:translateY(20px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+
+    .form-container h2{
+        text-align:center;
+        margin-bottom:20px;
+        color:#0f172a;
+    }
+
+    .input-group{
+        margin-bottom:18px;
+        display:flex;
+        flex-direction:column;
+    }
+
+    .input-group label{
+        font-size:14px;
+        margin-bottom:5px;
+        color:#334155;
+        font-weight:bold;
+    }
+
+    .input-group input{
+        padding:11px;
+        border-radius:8px;
+        border:1px solid #cbd5e1;
+        outline:none;
+        transition:0.25s;
+    }
+
+    .input-group input:focus{
+        border-color:#3b82f6;
+        box-shadow:0 0 0 3px rgba(59,130,246,0.2);
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        border:none;
+        background:#3b82f6;
+        color:white;
+        font-size:16px;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.25s;
+        font-weight:bold;
+    }
+
+    button:hover{
+        background:#2563eb;
+        transform:translateY(-2px);
+    }
+
+    button:active{
+        transform:scale(0.98);
+    }
+</style>
+
+<div class="form-container">
+    <h2>Registration Form</h2>
+
+    <form>
+        <div class="input-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="input-group">
+            <label>Number</label>
+            <input type="number" placeholder="Enter number" required>
+        </div>
+
+        <div class="input-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="07XXXXXXXX" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" placeholder="example@email.com" required>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15955.426225912785!2d36.783441496676666!3d-1.258067729679103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f176f9117b823%3A0xf9b8be5c8ce51ab!2sSpring%20Valley%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1770973430812!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</body>
+</html>
+
+
+
