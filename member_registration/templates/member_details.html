@@ -1,137 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>member detail</title>
-</head>
-    <!-- Bootstrap CSS -->
-    <link href="../../static/assets/styles/bootstrap/js/bootstrap.bundle.js" rel="stylesheet">
-
-
-<!-- NAVBAR START -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container">
-    <a class="navbar-brand" href="#">MemberSystem</a>
-
-    <!-- Toggle button for mobile -->
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navbarContent">
-      <ul class="navbar-nav ms-auto">
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">About</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Member Details</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Members List</a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="#">Profile</a>
-        </li>
-
-      </ul>
-    </div>
-  </div>
-</nav>
-<!-- NAVBAR END -->
-
-<!-- Bootstrap JS -->
-<script src="../../static/assets/styles/bootstrap/js/bootstrap.bundle.js"></script>
-<style>
-    *{
-        margin:0px;
-        padding:0px;
-        box-sizing:border-box;
-        font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body{
-        height:100vh;
-        display:flex;
-        justify-content:center;
-        align-items:center;
-        background: linear-gradient(135deg,#0f172a,#1e293b);
-    }
-
-    .form-container{
-        background:white;
-        padding:35px 30px;
-        border-radius:14px;
-        width:350px;
-        box-shadow:0 20px 40px rgba(0,0,0,0.3);
-        animation:fade 0.6s ease;
-    }
-
-    @keyframes fade{
-        from{opacity:0; transform:translateY(20px);}
-        to{opacity:1; transform:translateY(0);}
-    }
-
-    .form-container h2{
-        text-align:center;
-        margin-bottom:20px;
-        color:red;
-    }
-
-    .input-group{
-        margin-bottom:18px;
-        display:flex;
-        flex-direction:column;
-    }
-
-    .input-group label{
-        font-size:14px;
-        margin-bottom:5px;
-        color:brown;
-        font-weight:bold;
-    }
-
-    .input-group input{
-        padding:11px;
-        border-radius:8px;
-        border:1px solid #cbd5e1;
-        outline:none;
-        transition:0.25s;
-    }
-
-    .input-group input:focus{
-        border-color:#3b82f6;
-        box-shadow:0 0 0 3px rgba(59,130,246,0.2);
-    }
-
-    button{
-        width:100%;
-        padding:12px;
-        border:none;
-        background:green;
-        color:white;
-        font-size:16px;
-        border-radius:8px;
-        cursor:pointer;
-        transition:0.25s;
-        font-weight:bold;
-    }
-
-    button:hover{
-        background:red;
-        transform:translateY(-2px);
-    }
-
-    button:active{
-        transform:scale(0.98);
-    }
-
-</style>
-<body>
-
+{% extends 'base.html' %}
+{% block title %}
+ Member_details
+{% endblock %}
+{% block content %}
 <div class="form-container">
     <h2>Member_details Form</h2>
 
@@ -160,9 +31,7 @@
 
     </form>
 </div>
- <footer><p>created by Njuguna@2026</p></footer>
-
-</body>
+{% endblock %}
 
 
 

@@ -131,3 +131,215 @@ footer {
     font:20px
     padding:15px
     }
+    <style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background:blue;
+        padding:40px;
+        line-height:1.4;
+    }
+
+    .about{
+        max-width:700px;
+        margin:auto;
+        background:grey;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    h3{
+        color:green;
+        margin-bottom:10px;
+    }
+
+    p{
+        margin-bottom:20px;
+        color:white;
+    }
+
+    ul{
+        padding-left:20px;
+        color:brown;
+    }
+
+    li{
+        margin-bottom:8px;
+    }
+</style>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background: linear-gradient(135deg,#0f172a,#1e293b);
+    }
+
+    .form-container{
+        background:red;
+        padding:35px 30px;
+        border-radius:14px;
+        width:350px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.3);
+        animation:fade 0.6s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0; transform:translateY(20px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+
+    .form-container h2{
+        text-align:center;
+        margin-bottom:20px;
+        color:#0f172a;
+    }
+
+    .input-group{
+        margin-bottom:18px;
+        display:flex;
+        flex-direction:column;
+    }
+
+    .input-group label{
+        font-size:14px;
+        margin-bottom:5px;
+        color:#334155;
+        font-weight:bold;
+    }
+
+    .input-group input{
+        padding:11px;
+        border-radius:8px;
+        border:1px solid #cbd5e1;
+        outline:none;
+        transition:0.25s;
+    }
+
+    .input-group input:focus{
+        border-color:#3b82f6;
+        box-shadow:0 0 0 3px rgba(59,130,246,0.2);
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        border:none;
+        background:#3b82f6;
+        color:white;
+        font-size:16px;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.25s;
+        font-weight:bold;
+    }
+
+    button:hover{
+        background:#2563eb;
+        transform:translateY(-2px);
+    }
+
+    button:active{
+        transform:scale(0.98);
+    }
+    footer{
+    background:yellow
+    color:green
+    }
+
+</style>
+
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background: linear-gradient(135deg,#0f172a,#1e293b);
+    }
+
+    .form-container{
+        background:white;
+        padding:35px 30px;
+        border-radius:14px;
+        width:350px;
+        box-shadow:0 20px 40px rgba(0,0,0,0.3);
+        animation:fade 0.6s ease;
+    }
+
+    @keyframes fade{
+        from{opacity:0; transform:translateY(20px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+
+    .form-container h2{
+        text-align:center;
+        margin-bottom:20px;
+        color:red;
+    }
+
+    .input-group{
+        margin-bottom:18px;
+        display:flex;
+        flex-direction:column;
+    }
+
+    .input-group label{
+        font-size:14px;
+        margin-bottom:5px;
+        color:brown;
+        font-weight:bold;
+    }
+
+    .input-group input{
+        padding:11px;
+        border-radius:8px;
+        border:1px solid #cbd5e1;
+        outline:none;
+        transition:0.25s;
+    }
+
+    .input-group input:focus{
+        border-color:#3b82f6;
+        box-shadow:0 0 0 3px rgba(59,130,246,0.2);
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        border:none;
+        background:green;
+        color:white;
+        font-size:16px;
+        border-radius:8px;
+        cursor:pointer;
+        transition:0.25s;
+        font-weight:bold;
+    }
+
+    button:hover{
+        background:red;
+        transform:translateY(-2px);
+    }
+
+    button:active{
+        transform:scale(0.98);
+    }
+
+</style>
